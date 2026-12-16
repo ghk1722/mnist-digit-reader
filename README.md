@@ -1,4 +1,3 @@
-# mnist-digit-reader
 
 ✍️ 손글씨 숫자 인식 CNN (MNIST)
 
